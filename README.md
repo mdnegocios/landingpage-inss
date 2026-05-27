@@ -26,7 +26,7 @@ O arquivo `netlify.toml` tambem inclui redirect de SPA para o React Router.
 Repositorio remoto configurado:
 
 ```bash
-origin https://github.com/mdnegocios/consignado-inss.git
+origin https://github.com/mdnegocios/landingpage-inss.git
 ```
 
 Para publicar no GitHub, revise o status e faca o push:
